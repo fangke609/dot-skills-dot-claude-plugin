@@ -1,0 +1,23 @@
+
+{
+  "name": "Bingo-agent-skills",
+  "owner": {
+    "name": "feifeng",
+    "email": "fengfeiqiang609@foxmail.com"
+  },
+  "metadata": {
+    "description": "Bingo skills",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "Custom-skills",
+      "description": "A simple time plugin (Beijing Time)",
+      "source": "./",
+      "strict": false,
+      "skills": [
+        "./tell-time"
+      ]
+    }
+  ]
+}
